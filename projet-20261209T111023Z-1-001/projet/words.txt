@@ -1,0 +1,27 @@
+# Format:  Category:WORD 
+Tunisia:MATEUR
+Tunisia:BIZERTE
+Tunisia:SOUSSE
+Tunisia:SFAX
+Tunisia:KAIROUAN
+Tunisia:TOZEUR
+Tunisia:DJERBA
+Tunisia:HAMMAMET
+Tunisia:TABARKA
+Tunisia:NABEUL
+Countries:BRAZIL
+Countries:CANADA
+Countries:EGYPT
+Countries:GERMANY
+Countries:JAPAN
+Countries:MOROCCO
+Countries:NORWAY
+Countries:PORTUGAL
+Animals:ELEPHANT
+Animals:GIRAFFE
+Animals:DOLPHIN
+Animals:PENGUIN
+Animals:KANGAROO
+Animals:CROCODILE
+Animals:BUTTERFLY
+Animals:FLAMINGO
